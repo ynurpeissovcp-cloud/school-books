@@ -17,14 +17,14 @@
 | История Казахстана (XVIII–XIX вв.) 7 | arsen/history-kz-7.pdf | рус. | 224 | ? |
 | Казахский язык (Оразбаева, «Қазақ тілі мен әдебиеті») | arsen/kazakh-7.pdf | каз. | 151 | ? |
 | Русский язык 7 | arsen/russian-7.pdf | рус. | 305 | ? |
-| Химия (Chemistry Grade 7, Astana-kitap) | — нет, прислать | англ. | | |
+| Химия (Chemistry Grade 7, Astana-kitap) | arsen/chemistry-7.pdf | англ. | 176 | ? |
 
 ## Дария — 9 класс (9F, TAMOS)
 
 | Предмет | Файл | Язык | Стр. PDF | Сдвиг |
 |---|---|---|---|---|
 | Химия (Chemistry Grade 9, Astana-kitap) | dariya/chemistry-9.pdf | англ. | 462 | ? |
-| Алгебра 9 | — нет, прислать | | | |
+| Алгебра (Algebra Grade 9, Astana-kitap 2023) | dariya/algebra-9.pdf | англ. | 234 | ? |
 | География Казахстана | — нет, прислать | | | |
 | Физика и астрономия 9 | — нет, прислать | | | |
 
